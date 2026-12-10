@@ -1,15 +1,15 @@
 {
-    "updated_at": "2026-12-09 09:24:37 KST",
+    "updated_at": "2026-12-10 13:45:12 KST",
     "strategy_version": "qqq_monthly_heikin_ashi_v1",
-    "fx_rate": 1323.88,
-    "fx_change": 12.17,
-    "fx_pct": 0.93,
+    "fx_rate": 1319.57,
+    "fx_change": 2.31,
+    "fx_pct": 0.18,
     "qqq": {
-        "price": 649.73,
-        "change": 5.57,
-        "pct": 0.86,
-        "sma_120": 706.0,
-        "sma_200": 684.77,
+        "price": 653.69,
+        "change": 3.96,
+        "pct": 0.61,
+        "sma_120": 705.29,
+        "sma_200": 685.01,
         "ha_monthly": {
             "state": "red",
             "previous_state": "green",
@@ -21,16 +21,16 @@
         }
     },
     "vxn": {
-        "price": 32.44,
-        "change": 2.11,
-        "pct": 6.96
+        "price": 28.87,
+        "change": -1.63,
+        "pct": -5.34
     },
     "btc_etf_flow": {
-        "latest_usd_m": -14.1,
-        "latest_date": "2026-12-08",
-        "five_day_usd_m": -861.2,
-        "five_day_start": "2026-12-02",
-        "five_day_end": "2026-12-08",
+        "latest_usd_m": 116.2,
+        "latest_date": "2026-12-09",
+        "five_day_usd_m": -502.9,
+        "five_day_start": "2026-12-03",
+        "five_day_end": "2026-12-09",
         "days_count": 5,
         "source": "Farside Investors",
         "status": "ok"
@@ -39,70 +39,70 @@
         "qld": {
             "ticker": "QLD",
             "name": "QLD",
-            "price": 71.28,
+            "price": 72.17,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-09 09:24:37 KST"
+            "updated_at": "2026-12-10 13:45:12 KST"
         },
         "qqq": {
             "ticker": "QQQ",
             "name": "QQQ",
-            "price": 649.73,
+            "price": 653.69,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-09 09:24:37 KST"
+            "updated_at": "2026-12-10 13:45:12 KST"
         },
         "voo": {
             "ticker": "VOO",
             "name": "VOO",
-            "price": 665.88,
+            "price": 666.055,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-09 09:24:37 KST"
+            "updated_at": "2026-12-10 13:45:12 KST"
         },
         "brkb": {
             "ticker": "BRK-B",
             "name": "BRK.B",
-            "price": 577.2,
+            "price": 571.24,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-09 09:24:37 KST"
+            "updated_at": "2026-12-10 13:45:12 KST"
         },
         "visa": {
             "ticker": "V",
             "name": "Visa",
-            "price": 437.3,
+            "price": 439.78,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-09 09:24:37 KST"
+            "updated_at": "2026-12-10 13:45:12 KST"
         },
         "tsm": {
             "ticker": "TSM",
             "name": "TSMC",
-            "price": 337.56,
+            "price": 341.21,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-09 09:24:37 KST"
+            "updated_at": "2026-12-10 13:45:12 KST"
         },
         "tem": {
             "ticker": "TEM",
             "name": "Tempus AI",
-            "price": 62.17,
+            "price": 62.22,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-09 09:24:37 KST"
+            "updated_at": "2026-12-10 13:45:12 KST"
         },
         "gold": {
             "ticker": "04020000",
             "name": "금 99.99_1kg",
-            "price": 161400.0,
+            "price": 160090.0,
             "currency": "KRW",
             "unit": "g",
-            "market_date": "20261208",
-            "change": 1660.0,
-            "pct": 1.04,
+            "market_date": "20261209",
+            "change": -1310.0,
+            "pct": -0.81,
             "status": "ok",
-            "updated_at": "2026-12-09 09:24:37 KST"
+            "updated_at": "2026-12-10 13:45:12 KST"
         }
     }
 }
