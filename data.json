@@ -1,15 +1,15 @@
 {
-    "updated_at": "2026-12-10 13:45:12 KST",
+    "updated_at": "2026-12-11 15:51:04 KST",
     "strategy_version": "qqq_monthly_heikin_ashi_v1",
-    "fx_rate": 1319.57,
-    "fx_change": 2.31,
-    "fx_pct": 0.18,
+    "fx_rate": 1327.68,
+    "fx_change": 10.58,
+    "fx_pct": 0.8,
     "qqq": {
-        "price": 653.69,
-        "change": 3.96,
-        "pct": 0.61,
-        "sma_120": 705.29,
-        "sma_200": 685.01,
+        "price": 632.6,
+        "change": -21.09,
+        "pct": -3.23,
+        "sma_120": 704.42,
+        "sma_200": 685.1,
         "ha_monthly": {
             "state": "red",
             "previous_state": "green",
@@ -21,16 +21,16 @@
         }
     },
     "vxn": {
-        "price": 28.87,
-        "change": -1.63,
-        "pct": -5.34
+        "price": 34.14,
+        "change": 5.27,
+        "pct": 18.25
     },
     "btc_etf_flow": {
-        "latest_usd_m": 116.2,
-        "latest_date": "2026-12-09",
-        "five_day_usd_m": -502.9,
-        "five_day_start": "2026-12-03",
-        "five_day_end": "2026-12-09",
+        "latest_usd_m": -86.3,
+        "latest_date": "2026-12-10",
+        "five_day_usd_m": 187.3,
+        "five_day_start": "2026-12-04",
+        "five_day_end": "2026-12-10",
         "days_count": 5,
         "source": "Farside Investors",
         "status": "ok"
@@ -39,70 +39,70 @@
         "qld": {
             "ticker": "QLD",
             "name": "QLD",
-            "price": 72.17,
+            "price": 67.45,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-10 13:45:12 KST"
+            "updated_at": "2026-12-11 15:51:04 KST"
         },
         "qqq": {
             "ticker": "QQQ",
             "name": "QQQ",
-            "price": 653.69,
+            "price": 632.6,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-10 13:45:12 KST"
+            "updated_at": "2026-12-11 15:51:04 KST"
         },
         "voo": {
             "ticker": "VOO",
             "name": "VOO",
-            "price": 666.055,
+            "price": 646.57,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-10 13:45:12 KST"
+            "updated_at": "2026-12-11 15:51:04 KST"
         },
         "brkb": {
             "ticker": "BRK-B",
             "name": "BRK.B",
-            "price": 571.24,
+            "price": 563.52,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-10 13:45:12 KST"
+            "updated_at": "2026-12-11 15:51:04 KST"
         },
         "visa": {
             "ticker": "V",
             "name": "Visa",
-            "price": 439.78,
+            "price": 430.34,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-10 13:45:12 KST"
+            "updated_at": "2026-12-11 15:51:04 KST"
         },
         "tsm": {
             "ticker": "TSM",
             "name": "TSMC",
-            "price": 341.21,
+            "price": 324.2711,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-10 13:45:12 KST"
+            "updated_at": "2026-12-11 15:51:04 KST"
         },
         "tem": {
             "ticker": "TEM",
             "name": "Tempus AI",
-            "price": 62.22,
+            "price": 54.55,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-10 13:45:12 KST"
+            "updated_at": "2026-12-11 15:51:04 KST"
         },
         "gold": {
             "ticker": "04020000",
             "name": "금 99.99_1kg",
-            "price": 160090.0,
+            "price": 161100.0,
             "currency": "KRW",
             "unit": "g",
-            "market_date": "20261209",
-            "change": -1310.0,
-            "pct": -0.81,
+            "market_date": "20261210",
+            "change": 1010.0,
+            "pct": 0.63,
             "status": "ok",
-            "updated_at": "2026-12-10 13:45:12 KST"
+            "updated_at": "2026-12-11 15:51:04 KST"
         }
     }
 }
