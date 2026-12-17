@@ -1,15 +1,15 @@
 {
-    "updated_at": "2026-12-17 06:57:49 KST",
+    "updated_at": "2026-12-18 03:43:48 KST",
     "strategy_version": "qqq_monthly_heikin_ashi_v1",
-    "fx_rate": 1355.51,
-    "fx_change": 32.27,
-    "fx_pct": 2.44,
+    "fx_rate": 1341.44,
+    "fx_change": 0.55,
+    "fx_pct": 0.04,
     "qqq": {
-        "price": 638.94,
-        "change": 12.41,
-        "pct": 1.98,
-        "sma_120": 701.87,
-        "sma_200": 685.7,
+        "price": 664.84,
+        "change": 25.9,
+        "pct": 4.05,
+        "sma_120": 701.38,
+        "sma_200": 685.98,
         "ha_monthly": {
             "state": "red",
             "previous_state": "green",
@@ -21,16 +21,16 @@
         }
     },
     "vxn": {
-        "price": 30.5,
-        "change": -1.54,
-        "pct": -4.81
+        "price": 27.83,
+        "change": -2.67,
+        "pct": -8.75
     },
     "btc_etf_flow": {
         "latest_usd_m": 0.0,
-        "latest_date": "2026-12-16",
-        "five_day_usd_m": -777.8,
-        "five_day_start": "2026-12-10",
-        "five_day_end": "2026-12-16",
+        "latest_date": "2026-12-17",
+        "five_day_usd_m": -1022.8,
+        "five_day_start": "2026-12-11",
+        "five_day_end": "2026-12-17",
         "days_count": 5,
         "source": "Farside Investors",
         "status": "ok"
@@ -39,70 +39,70 @@
         "qld": {
             "ticker": "QLD",
             "name": "QLD",
-            "price": 68.6791,
+            "price": 74.26,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-17 06:57:49 KST"
+            "updated_at": "2026-12-18 03:43:48 KST"
         },
         "qqq": {
             "ticker": "QQQ",
             "name": "QQQ",
-            "price": 638.94,
+            "price": 664.84,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-17 06:57:49 KST"
+            "updated_at": "2026-12-18 03:43:48 KST"
         },
         "voo": {
             "ticker": "VOO",
             "name": "VOO",
-            "price": 639.78,
+            "price": 658.8262,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-17 06:57:49 KST"
+            "updated_at": "2026-12-18 03:43:48 KST"
         },
         "brkb": {
             "ticker": "BRK-B",
             "name": "BRK.B",
-            "price": 557.75,
+            "price": 563.38,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-17 06:57:49 KST"
+            "updated_at": "2026-12-18 03:43:48 KST"
         },
         "visa": {
             "ticker": "V",
             "name": "Visa",
-            "price": 418.85,
+            "price": 421.62,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-17 06:57:49 KST"
+            "updated_at": "2026-12-18 03:43:48 KST"
         },
         "tsm": {
             "ticker": "TSM",
             "name": "TSMC",
-            "price": 333.3899,
+            "price": 355.405,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-17 06:57:49 KST"
+            "updated_at": "2026-12-18 03:43:48 KST"
         },
         "tem": {
             "ticker": "TEM",
             "name": "Tempus AI",
-            "price": 58.39,
+            "price": 65.03,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-17 06:57:49 KST"
+            "updated_at": "2026-12-18 03:43:48 KST"
         },
         "gold": {
             "ticker": "04020000",
             "name": "금 99.99_1kg",
-            "price": 160090.0,
+            "price": 160300.0,
             "currency": "KRW",
             "unit": "g",
-            "market_date": "20261215",
-            "change": 1860.0,
-            "pct": 1.18,
+            "market_date": "20261216",
+            "change": 210.0,
+            "pct": 0.13,
             "status": "ok",
-            "updated_at": "2026-12-17 06:57:49 KST"
+            "updated_at": "2026-12-18 03:43:48 KST"
         }
     }
 }
