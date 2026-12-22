@@ -1,36 +1,36 @@
 {
-    "updated_at": "2026-12-22 06:52:50 KST",
+    "updated_at": "2026-12-23 05:04:44 KST",
     "strategy_version": "qqq_monthly_heikin_ashi_v1",
-    "fx_rate": 1333.46,
-    "fx_change": -5.34,
-    "fx_pct": -0.4,
+    "fx_rate": 1337.57,
+    "fx_change": -4.83,
+    "fx_pct": -0.36,
     "qqq": {
-        "price": 677.99,
-        "change": 0.09,
-        "pct": 0.01,
-        "sma_120": 700.53,
-        "sma_200": 686.75,
+        "price": 667.38,
+        "change": -10.61,
+        "pct": -1.56,
+        "sma_120": 698.96,
+        "sma_200": 685.88,
         "ha_monthly": {
             "state": "red",
             "previous_state": "green",
             "changed": true,
             "transition": "green_to_red",
             "completed_month": "2026-11",
-            "ha_open": 716.0487,
-            "ha_close": 665.2875
+            "ha_open": 714.8013,
+            "ha_close": 664.1285
         }
     },
     "vxn": {
-        "price": 22.7,
-        "change": -0.83,
-        "pct": -3.53
+        "price": 24.12,
+        "change": 1.42,
+        "pct": 6.26
     },
     "btc_etf_flow": {
         "latest_usd_m": 0.0,
-        "latest_date": "2026-12-21",
-        "five_day_usd_m": -609.2,
-        "five_day_start": "2026-12-15",
-        "five_day_end": "2026-12-21",
+        "latest_date": "2026-12-22",
+        "five_day_usd_m": -575.0,
+        "five_day_start": "2026-12-16",
+        "five_day_end": "2026-12-22",
         "days_count": 5,
         "source": "Farside Investors",
         "status": "ok"
@@ -39,70 +39,70 @@
         "qld": {
             "ticker": "QLD",
             "name": "QLD",
-            "price": 77.43,
+            "price": 74.9886,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-22 06:52:50 KST"
+            "updated_at": "2026-12-23 05:04:44 KST"
         },
         "qqq": {
             "ticker": "QQQ",
             "name": "QQQ",
-            "price": 677.99,
+            "price": 667.38,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-22 06:52:50 KST"
+            "updated_at": "2026-12-23 05:04:44 KST"
         },
         "voo": {
             "ticker": "VOO",
             "name": "VOO",
-            "price": 672.51,
+            "price": 668.75,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-22 06:52:50 KST"
+            "updated_at": "2026-12-23 05:04:44 KST"
         },
         "brkb": {
             "ticker": "BRK-B",
             "name": "BRK.B",
-            "price": 577.78,
+            "price": 582.78,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-22 06:52:50 KST"
+            "updated_at": "2026-12-23 05:04:44 KST"
         },
         "visa": {
             "ticker": "V",
             "name": "Visa",
-            "price": 432.51,
+            "price": 437.36,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-22 06:52:50 KST"
+            "updated_at": "2026-12-23 05:04:44 KST"
         },
         "tsm": {
             "ticker": "TSM",
             "name": "TSMC",
-            "price": 358.12,
+            "price": 345.965,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-22 06:52:50 KST"
+            "updated_at": "2026-12-23 05:04:44 KST"
         },
         "tem": {
             "ticker": "TEM",
             "name": "Tempus AI",
-            "price": 71.2,
+            "price": 67.9,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-22 06:52:50 KST"
+            "updated_at": "2026-12-23 05:04:44 KST"
         },
         "gold": {
             "ticker": "04020000",
             "name": "금 99.99_1kg",
-            "price": 159270.0,
+            "price": 157520.0,
             "currency": "KRW",
             "unit": "g",
-            "market_date": "20261218",
-            "change": -730.0,
-            "pct": -0.46,
+            "market_date": "20261221",
+            "change": -1750.0,
+            "pct": -1.1,
             "status": "ok",
-            "updated_at": "2026-12-22 06:52:50 KST"
+            "updated_at": "2026-12-23 05:04:44 KST"
         }
     }
 }
