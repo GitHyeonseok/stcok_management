@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-12-25 08:49:12 KST",
+    "updated_at": "2026-12-26 04:29:29 KST",
     "strategy_version": "qqq_monthly_heikin_ashi_v1",
-    "fx_rate": 1332.98,
-    "fx_change": -3.35,
-    "fx_pct": -0.25,
+    "fx_rate": 1335.52,
+    "fx_change": -0.73,
+    "fx_pct": -0.05,
     "qqq": {
         "price": 680.84,
         "change": 3.58,
@@ -26,9 +26,9 @@
         "pct": -4.41
     },
     "btc_etf_flow": {
-        "latest_usd_m": 0.0,
+        "latest_usd_m": 281.7,
         "latest_date": "2026-12-24",
-        "five_day_usd_m": -261.5,
+        "five_day_usd_m": 20.2,
         "five_day_start": "2026-12-18",
         "five_day_end": "2026-12-24",
         "days_count": 5,
@@ -42,7 +42,7 @@
             "price": 77.715,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-25 08:49:12 KST"
+            "updated_at": "2026-12-26 04:29:29 KST"
         },
         "qqq": {
             "ticker": "QQQ",
@@ -50,7 +50,7 @@
             "price": 680.84,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-25 08:49:12 KST"
+            "updated_at": "2026-12-26 04:29:29 KST"
         },
         "voo": {
             "ticker": "VOO",
@@ -58,7 +58,7 @@
             "price": 679.725,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-25 08:49:12 KST"
+            "updated_at": "2026-12-26 04:29:29 KST"
         },
         "brkb": {
             "ticker": "BRK-B",
@@ -66,7 +66,7 @@
             "price": 587.459,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-25 08:49:12 KST"
+            "updated_at": "2026-12-26 04:29:29 KST"
         },
         "visa": {
             "ticker": "V",
@@ -74,7 +74,7 @@
             "price": 446.69,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-25 08:49:12 KST"
+            "updated_at": "2026-12-26 04:29:29 KST"
         },
         "tsm": {
             "ticker": "TSM",
@@ -82,7 +82,7 @@
             "price": 348.84,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-25 08:49:12 KST"
+            "updated_at": "2026-12-26 04:29:29 KST"
         },
         "tem": {
             "ticker": "TEM",
@@ -90,19 +90,19 @@
             "price": 66.605,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-25 08:49:12 KST"
+            "updated_at": "2026-12-26 04:29:29 KST"
         },
         "gold": {
             "ticker": "04020000",
             "name": "금 99.99_1kg",
-            "price": 157540.0,
+            "price": 155750.0,
             "currency": "KRW",
             "unit": "g",
-            "market_date": "20261224",
-            "change": 1790.0,
-            "pct": 1.15,
+            "market_date": "20261223",
+            "change": -150.0,
+            "pct": -0.1,
             "status": "ok",
-            "updated_at": "2026-12-25 08:49:12 KST"
+            "updated_at": "2026-12-26 04:29:29 KST"
         }
     }
 }
