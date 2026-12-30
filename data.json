@@ -1,15 +1,15 @@
 {
-    "updated_at": "2026-12-30 05:59:19 KST",
+    "updated_at": "2026-12-30 10:46:00 KST",
     "strategy_version": "qqq_monthly_heikin_ashi_v1",
-    "fx_rate": 1332.24,
-    "fx_change": -1.01,
-    "fx_pct": -0.08,
+    "fx_rate": 1336.48,
+    "fx_change": -0.66,
+    "fx_pct": -0.05,
     "qqq": {
-        "price": 674.74,
-        "change": -3.93,
-        "pct": -0.58,
-        "sma_120": 697.75,
-        "sma_200": 687.47,
+        "price": 678.67,
+        "change": -2.17,
+        "pct": -0.32,
+        "sma_120": 698.13,
+        "sma_200": 687.05,
         "ha_monthly": {
             "state": "red",
             "previous_state": "green",
@@ -21,14 +21,14 @@
         }
     },
     "vxn": {
-        "price": 21.54,
-        "change": 0.52,
-        "pct": 2.47
+        "price": 21.71,
+        "change": 0.69,
+        "pct": 3.28
     },
     "btc_etf_flow": {
-        "latest_usd_m": 0.0,
+        "latest_usd_m": 1.4,
         "latest_date": "2026-12-29",
-        "five_day_usd_m": 372.0,
+        "five_day_usd_m": 373.4,
         "five_day_start": "2026-12-22",
         "five_day_end": "2026-12-29",
         "days_count": 5,
@@ -39,70 +39,70 @@
         "qld": {
             "ticker": "QLD",
             "name": "QLD",
-            "price": 76.39,
+            "price": 76.38,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-30 05:59:19 KST"
+            "updated_at": "2026-12-30 10:46:00 KST"
         },
         "qqq": {
             "ticker": "QQQ",
             "name": "QQQ",
-            "price": 674.74,
+            "price": 678.67,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-30 05:59:19 KST"
+            "updated_at": "2026-12-30 10:46:00 KST"
         },
         "voo": {
             "ticker": "VOO",
             "name": "VOO",
-            "price": 676.99,
+            "price": 676.82,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-30 05:59:19 KST"
+            "updated_at": "2026-12-30 10:46:00 KST"
         },
         "brkb": {
             "ticker": "BRK-B",
             "name": "BRK.B",
-            "price": 590.85,
+            "price": 590.88,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-30 05:59:19 KST"
+            "updated_at": "2026-12-30 10:46:00 KST"
         },
         "visa": {
             "ticker": "V",
             "name": "Visa",
-            "price": 446.8,
+            "price": 446.85,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-30 05:59:19 KST"
+            "updated_at": "2026-12-30 10:46:00 KST"
         },
         "tsm": {
             "ticker": "TSM",
             "name": "TSMC",
-            "price": 343.055,
+            "price": 342.54,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-30 05:59:19 KST"
+            "updated_at": "2026-12-30 10:46:00 KST"
         },
         "tem": {
             "ticker": "TEM",
             "name": "Tempus AI",
-            "price": 64.86,
+            "price": 64.88,
             "currency": "USD",
             "unit": "주",
-            "updated_at": "2026-12-30 05:59:19 KST"
+            "updated_at": "2026-12-30 10:46:00 KST"
         },
         "gold": {
             "ticker": "04020000",
             "name": "금 99.99_1kg",
-            "price": 155770.0,
+            "price": 155380.0,
             "currency": "KRW",
             "unit": "g",
-            "market_date": "20261228",
-            "change": -1770.0,
-            "pct": -1.12,
+            "market_date": "20261229",
+            "change": -390.0,
+            "pct": -0.25,
             "status": "ok",
-            "updated_at": "2026-12-30 05:59:19 KST"
+            "updated_at": "2026-12-30 10:46:00 KST"
         }
     }
 }
